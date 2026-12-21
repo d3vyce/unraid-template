@@ -23,7 +23,7 @@ disable_mlock = "true"</Overview>
   <Category>Security: Tools:</Category>
   <WebUI>http://[IP]:[PORT:8200]</WebUI>
   <TemplateURL/>
-  <Icon>https://www.gravatar.com/avatar/f7304a610df968cef5badc9e9dcd40e0?s=120&amp;amp;r=g&amp;amp;d=404</Icon>
+  <Icon>https://raw.githubusercontent.com/d3vyce/unraid-template/main/icon/vault-icon.jpg</Icon>
   <ExtraParams>--cap-add=IPC_LOCK</ExtraParams>
   <PostArgs>server</PostArgs>
   <Config Name="data" Target="/vault/file/" Default="/mnt/user/appdata/vault/data/" Mode="rw" Description="" Type="Path" Display="always" Required="false" Mask="false">/mnt/user/appdata/vault/data/</Config>
